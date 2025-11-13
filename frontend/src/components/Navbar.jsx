@@ -6,7 +6,7 @@ import { ChevronDown } from 'lucide-react';
 const Navbar = () => {
     const navlinks = ["About Us", "On Demand JC", "Management"]
     return (
-        <div className='bg-[#86bcde] w-[90] h-20 md:rounded-full rounded-3xl  md:my-5 my-2 px-2 flex items-center justify-between'>
+        <div className='NavbarMainContainer bg-[#86bcde] w-full h-20 md:rounded-full rounded-3xl  md:my-5 my-2 px-2 flex items-center justify-between'>
             {/* logo */}
             <div className='w-[210px] h-16 my-3 bg-white rounded-full flex items-center justify-between px-2 pr-4 cursor-pointer'>
                 <div className='w-14 h-26 mt-1 hover:scale-90 transition duration-300'>
