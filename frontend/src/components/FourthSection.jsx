@@ -47,7 +47,7 @@ const FourthSection = () => {
 
 
   return (
-    <div className='MainContainer md:flex flex-col items-center w-full h-screen mt-14'>
+    <div className='MainContainer md:flex flex-col items-center w-full h-auto mt-14'>
       <div className='TopContainer flex flex-col items-center justify-center w-full gap-5'>
         <h1 className="font-Poppins md:text-6xl text-3xl text-center md:text-center w-full md:w-[80%] font-medium leading-snug">
           Our tour package guarantees a smooth and unforgettable adventure.

@@ -4,6 +4,8 @@ import Banner from '../components/Banner'
 import SecondSection from '../components/SecondSection'
 import ThirdSection from '../components/ThirdSection'
 import FourthSection from '../components/FourthSection'
+import FifthSection from '../components/FifthSection'
+import Footer from '../components/Footer'
 
 const Home = () => {
     return (
@@ -13,6 +15,8 @@ const Home = () => {
             <SecondSection/>
             <ThirdSection/>
             <FourthSection/>
+            <FifthSection/>
+            <Footer/>
         </div>
     )
 }
